@@ -35,9 +35,14 @@ Le dernier live est en fin de tableau, juste avant `}],Hu=[...`.
   visioUrl: "https://meet.google.com/...",  // bouton visio, visible UNIQUEMENT si live à venir
   resources: [{label:"...", url:"..."}, ...], // optionnel : liens cliquables
   format: "rencontre",                        // optionnel : absent = live ; "rencontre" ajoute un badge « Rencontre »
-  program: [{time:"20 h 00", label:"..."}]   // optionnel : bloc « Programme » affiché seulement s'il existe
+  program: [{time:"20 h 00", label:"..."}],  // optionnel : bloc « Programme » affiché seulement s'il existe
+  embedForm: {title:"...", src:"https://tally.so/embed/...", until:"2026-12-04T21:00:00+01:00"}
+                                              // optionnel : formulaire Tally en iframe au-dessus des cartes, jusqu'à `until`
 }
 ```
+
+Lien direct : `https://lives.rochane.fr/#NN` déplie la carte NN. Si elle a un `embedForm` actif, la page défile
+jusqu'au bloc formulaire, placé juste au-dessus de la carte.
 
 ### Logique d'affichage (déjà câblée dans le bundle)
 
