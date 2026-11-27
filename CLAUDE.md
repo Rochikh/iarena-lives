@@ -33,7 +33,9 @@ Le dernier live est en fin de tableau, juste avant `}],Hu=[...`.
   recording: "https://drive.google.com/file/d/XXX/view" | null,  // null = badge « Sans replay »
   notesUrl: null,                             // bouton « Notes » si renseigné
   visioUrl: "https://meet.google.com/...",  // bouton visio, visible UNIQUEMENT si live à venir
-  resources: [{label:"...", url:"..."}, ...]  // optionnel : liens cliquables
+  resources: [{label:"...", url:"..."}, ...], // optionnel : liens cliquables
+  format: "rencontre",                        // optionnel : absent = live ; "rencontre" ajoute un badge « Rencontre »
+  program: [{time:"20 h 00", label:"..."}]   // optionnel : bloc « Programme » affiché seulement s'il existe
 }
 ```
 
